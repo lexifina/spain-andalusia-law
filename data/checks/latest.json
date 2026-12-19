@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T08:20:32Z",
+ "generated": "2026-12-19T06:26:31Z",
  "latest": {
   "boe-autonomico|spain/andalusia/acts": {
    "attempt": 1,
@@ -26,14 +26,14 @@
     "repo": 242,
     "source_in_scope": 244
    },
-   "check_id": "es-boe-autonomico-20261218T061004Z",
+   "check_id": "es-boe-autonomico-20261219T060957Z",
    "commits": null,
    "corpus": "spain/andalusia/acts",
    "error": null,
-   "finished": "2026-12-18T06:10:49Z",
+   "finished": "2026-12-19T06:10:42Z",
    "flags": [],
    "gap": 2,
-   "note": "the BOE's list of 12513 consolidated norms (8884 Estatal, 3629 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261218T051920Z); this repository's data run to 2026-10-30; 2 norms whose force ran out at the BOE are not held: outside this repository's scope",
+   "note": "the BOE's list of 12514 consolidated norms (8885 Estatal, 3629 Autonómico) was read once at 05:19 UTC for the 20 Spanish corpora (check es-boe-estatal-20261219T051955Z); this repository's data run to 2026-10-30; 2 norms whose force ran out at the BOE are not held: outside this repository's scope",
    "outcome": "no-change",
    "published": {
     "added": [],
@@ -48,9 +48,9 @@
     "changed": [],
     "removed": []
    },
-   "snapshot": "2026-12-17T11:58:31Z",
+   "snapshot": "2026-12-18T11:36:59Z",
    "source": "boe-autonomico",
-   "started": "2026-12-18T06:10:04Z",
+   "started": "2026-12-19T06:09:57Z",
    "unexplained": 0,
    "verify": {
     "cycle_days": 30,
