@@ -6,18 +6,20 @@
 
 Cómo supervisa global-law todos los países: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Esta página hace lo mismo solo para Andalucía: cada vez que se lee una fuente oficial, cuándo y qué resultó (normas añadidas, modificadas y retiradas). La forma legible por máquina está en [data/checks/](../data/checks/) (JSON Lines, esquema `lexifina-check/1`), en `git log` como commits `Kind: check`, y mes a mes en [checks/](checks/).
 
-**Última comprobación:** 2026-12-23 06:09 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 27 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; sin cambios; 2 sin publicar, 0 de ellas sin motivo. Avisos: `audit-disagrees`.
+**Última comprobación:** 2026-12-29 06:10 UTC, Legislación consolidada del BOE, comunidades autónomas (datos abiertos): 15 direcciones leídas; 0 añadidas, 0 modificadas, 0 retiradas; sin cambios; 2 sin publicar, 0 de ellas sin motivo.
 
 ## Fuentes
 
 | Fuente | Carpetas | Frecuencia | Última comprobación correcta | Último resultado | Estado |
 | --- | --- | --- | --- | --- | --- |
-| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-23 06:09 UTC | sin cambios | vigilada |
+| [Legislación consolidada del BOE, comunidades autónomas (datos abiertos)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | diaria | 2026-12-29 06:10 UTC | sin cambios | vigilada |
 
 ## Los últimos 30 días
 
 | Inicio (UTC) | Fuente | Leídas | Añadidas | Modificadas | Retiradas | Sin publicar (sin motivo) | Resultado | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 06:10](checks/2026-12.md#es-boe-autonomico-20261229t061028z) | boe-autonomico | 15 | 0 | 0 | 0 | 2 (0) | sin cambios | — |
+| [2026-12-28 22:54](checks/2026-12.md#es-boe-autonomico-20261228t225411z) | boe-autonomico | 0 | 0 | 0 | 0 | 0 (0) | la comprobación falló | — |
 | [2026-12-23 06:08](checks/2026-12.md#es-boe-autonomico-20261223t060822z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
 | [2026-12-22 06:07](checks/2026-12.md#es-boe-autonomico-20261222t060745z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
 | [2026-12-21 06:06](checks/2026-12.md#es-boe-autonomico-20261221t060645z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
@@ -43,12 +45,6 @@ Cómo supervisa global-law todos los países: [global-law monitoring/](https://g
 | [2026-12-01 06:20](checks/2026-12.md#es-boe-autonomico-20261201t062015z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios | — |
 | [2026-11-30 06:13](checks/2026-11.md#es-boe-autonomico-20261130t061352z) | boe-autonomico | 26 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
 | [2026-11-29 06:13](checks/2026-11.md#es-boe-autonomico-20261129t061333z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-28 06:20](checks/2026-11.md#es-boe-autonomico-20261128t062010z) | boe-autonomico | 28 | 0 | 1 | 0 | 2 (0) | cambios encontrados | — |
-| [2026-11-27 06:17](checks/2026-11.md#es-boe-autonomico-20261127t061752z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-26 06:18](checks/2026-11.md#es-boe-autonomico-20261126t061818z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-25 06:14](checks/2026-11.md#es-boe-autonomico-20261125t061401z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-24 07:14](checks/2026-11.md#es-boe-autonomico-20261124t071402z) | boe-autonomico | 27 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
-| [2026-11-23 13:46](checks/2026-11.md#es-boe-autonomico-20261123t134629z) | boe-autonomico | 26 | 0 | 0 | 0 | 2 (0) | sin cambios `audit-disagrees` | — |
 
 ## Compruébelo usted mismo
 
